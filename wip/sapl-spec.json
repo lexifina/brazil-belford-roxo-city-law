@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-belford-roxo-city-law",
+ "host": "sapl.belfordroxo.rj.leg.br",
+ "city": "Belford Roxo",
+ "uf": "RJ",
+ "code": "BR-RJ-BELFORD-ROXO",
+ "slug": "brazil-belford-roxo-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "belfordroxo.rj.leg.br",
+ "laws": true
+}
