@@ -1,0 +1,307 @@
+{
+ "country": {
+  "code": "BR-RJ-BELFORD-ROXO",
+  "name": "Belford Roxo",
+  "slug": "brazil-belford-roxo-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Belford Roxo (SAPL)",
+   "email": "sapl@belfordroxo.rj.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Belford Roxo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.belfordroxo.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Belford Roxo, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Belford Roxo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.belfordroxo.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "4 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-01639": {
+   "label": "Lei nº 1.639, de 31 de março de 2023",
+   "title": "\"DÁ NOVA REDAÇÃO AO ARTIGO 1º DA LEI MUNICIPAL Nº. 10, DE 12 DE JANEIRO DE 1993 - Instituição da Fundação Educacional e Cultura de Belford Roxo - FUNBEL.\"",
+   "kind": "law",
+   "enacted": "2023-03-31",
+   "published": "2023-04-04",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00290": {
+   "label": "Lei Complementar nº 290, de 10 de março de 2023",
+   "title": "\"ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 280, DE 30 DE MARÇO DE 2022, QUE TRATA DA REVISÃO DO PLANO DIRETOR DO MUNICÍPIO DE BELFORD ROXO, E DÁ OUTRAS PROVIDÊNCIAS.\"",
+   "kind": "law",
+   "enacted": "2023-03-10",
+   "published": "2023-03-16",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00282": {
+   "label": "Lei Complementar nº 282, de 25 de maio de 2022",
+   "title": "\"Dispõe sobre a autorização ao Poder Executivo a aderir a parcelamentos para adequar sua dívida previdenciária\"",
+   "kind": "law",
+   "enacted": "2022-05-25",
+   "published": "2022-05-26",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-01621": {
+   "label": "Lei nº 1.621, de 10 de agosto de 2021",
+   "title": "\"Dispõe sobre a criação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/FUNDEB.\"",
+   "kind": "law",
+   "enacted": "2021-08-10",
+   "published": "2021-08-11",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/214",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-01639",
+   "short": "Lei 1639/2023",
+   "title": "Lei nº 1.639, de 31 de março de 2023",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/298",
+   "first_law": "lei-2023-01639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-04",
+     "source_url": "https://sapl.belfordroxo.rj.leg.br/media/sapl/public/normajuridica/2023/298/lei_municipal_1639_2023_0000001.pdf",
+     "sha256": "3c796859eb2ae6282bbe9e4bdaa0b4c4483d65b0fea48e1b10e074a26d3bf84d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº. 1639 de 31 de março 2023 \"DÁ NOVA REDAÇÃO AO ARTIGO 1º DA LEI MUNICIPAL Nº. 10, DE 12 DE JANEIRO DE 1993 - Instituição da Fundação Educacional e Cultura de Belford Roxo - FUNBEL.\"\nO POVO DO MUNICÍPIO DE BELFORD ROXO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O artigo 1º da Lei 10, de 12 de janeiro de 1993, passa a vigorar com a seguinte redação:\n\"Art. 1º. Fica o Poder Executivo autorizado a instituir com personalidade jurídica de direito público, a Fundação Educacional e Cultura de Belford Roxo - FUNBEL.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2 º",
+       "kind": "article",
+       "text": "Art. 2 º. Esta Lei entra em vigor na data de sua publicação.\nBelford Roxo, 31 de março de 2023.\nWAGNER DOS SANTOS CARNEIRO - WAGUINHO PREFEITO MUNICIPAL DECRETO N° 5.679, DE 03 DE ABRIL DE 2023 Abre em favor do Instituto de Previdência dos Servidores do Município de Belford Roxo - PREVIDE, Crédito Suplementar no valor de R$ 8.000.000,00 (Oito milhões de reais), para reforço das dotações consignadas no orçamento vigente.\nO PREFEITO DO MUNÌCIPIO DE BELFORD ROXO, no uso de suas atribuições, com fundamento no inciso III do § 1º do artigo 43º Lei Federal 4.320, de 17 de março de 1964, e tendo em vista a autorização constante nos artigos 8º da Lei Municipal 1.633 de 27 de janeiro de 2023;\nConsiderando ainda o descrito no parágrafo único do artigo 8º da Lei Municipal 1.633 de janeiro de 2023.\nDECRETA:\nArt. 1º - Fica aberto Crédito Suplementar no valor de R$ 8.000.000,00 (Oito milhões de reais), para atender à programação constante do Anexo I deste Decreto;\nArt. 2º - Os recursos necessários à execução do disposto no artigo anterior decorre-rão da anulação das dotações orçamentárias constantes do Anexo II deste Decreto, conforme disposto contido no inciso III do § 1º do artigo 43º da Lei Federal 4.320, de 17 de março de 1964;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Este Decreto entrará em vigor na data de sua publicação, revogando as disposições em contrário.\nAnexo I Em R$ ÓRGÃO UNIDADE PROGRAMA DESPESA FONTE SUPLEMENTAÇÃO PREVIDE RPPS 16.02.09.272.50.2.034 3.1.90.01.00 1500 5.000.000,00 PREVIDE RPPS 16.02.09.272.50.2.034 3.1.90.03.00 1800 3.000.000,00 Anexo II Em R$ ÓRGÃO UNIDADE PROGRAMA DESPESA FONTE ANULAÇÃO PREVIDE RPPS 16.02.09.272.50.2.034 3.3.90.08.00 1800 1.000.000,00 PREVIDE RPPS 16.02.09.272.50.2.034 3.3.90.10.00 1800 10.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.1.90.13.03 1800 10.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.1.90.13.04 1800 10.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.1.90.92.00 1800 120.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.3.90.30.00 1800 300.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.1.90.39.00 1800 420.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 3.1.90.93.00 1800 20.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 4.4.90.51.00 1800 100.000,00 PREVIDE RPPS 16.03.09.123.10.2.035 4.4.90.61.00 1800 10.000,00 PREVIDE RPPS 16.77.99.997.77.0.077 9.9.99.99.01 1800 1.000.000,00 PREVIDE RPPS 16.77.99.997.77.0.077 9.9.99.99.02 1500 2.500.000,00 PREVIDE RPPS 16.77.99.997.77.0.077 9.9.99.99.03 1500 2.500.000,00 WAGNER DOS SANTOS CARNEIRO - WAGUINHO PREFEITO MUNICIPAL DECRETO N° 5.680, DE 03 DE ABRIL DE 2023 Abre em favor de diversos órgãos, Crédito Suplementar no valor de R$ 3.600.000,00 (Três milhões e seiscentos mil reais), para reforço das dotações consignadas no or-çamento vigente.\nO PREFEITO DO MUNÌCIPIO DE BELFORD ROXO, no uso de suas atribuições, com fundamento no inciso III do § 1º do artigo 43º Lei Federal 4.320 de 17 de março de 1964 e tendo em vista a autorização constante no artigo 8º da Lei Municipal 1.633 de 27 de janeiro de 2023.\nDECRETA:\nArt. 1º - Fica aberto Crédito Suplementar no valor de R$ 3.600.000,00 (Três milhões e seiscentos mil reais), para atender à programação constante do Anexo I deste Decreto;\nArt. 2º - Os recursos necessários à execução do disposto no artigo anterior decorre-rão da anulação das dotações orçamentárias constantes do Anexo II deste Decreto, conforme disposto contido no inciso III do § 1º do artigo 43º da Lei Federal 4.320, de 17 de março de 1964 e\nArt. 3º - Este Decreto entrará em vigor na data de sua publicação, revogando as disposições em contrário.\nAnexo I Em R$ ÓRGÃO UNIDADE PROGRAMA DESPESA FONTE SUPLEMENTAÇÃO SEMED SEMED 07.01.12.365.43.2.040 3.3.90.39.00 1550 150.000,00 FMS SEMUS 08.01.10.302.39.1.008 4.4.90.51.00 1621 1.300.000,00 FMS SEMUS 08.01.10.302.39.2.051 3.3.90.92.00 1600 1.530.000,00 FMS SEMUS 08.01.10.302.39.2.051 3.3.90.92.00 1621 175.000,00 FMAS SEMASCM 56.01.08.122.01.2.058 3.3.90.39.00 1500 275.000,00 FMAS SEMASCM 56.01.08.244.34.2.068 3.3.90.92.00 1501 50.000,00 FMAS SEMASCM 56.01.08.244.34.2.068 3.3.90.92.00 1660 120.000,00 Anexo II Em R$ ÓRGÃO UNIDADE PROGRAMA DESPESA FONTE ANULAÇÃO SEMED SEMED 07.01.12.361.42.2.039 3.3.90.30.00 1550 150.000,00 FMS SEMUS 08.01.10.302.39.2.051 3.3.90.39.00 1600 1.530.000,00 FMS SEMUS 08.01.10.302.39.2.051 3.3.90.39.00 1621 1.475.000,00 FMAS SEMASCM 56.01.08.243.34.1.012 3.3.90.39.00 1660 120.000,00 FMAS SEMASCM 56.01.08.244.34.2.068 4.4.90.51.00 1501 50.000,00 FMAS SEMASCM 56.01.08.244.34.2.069 4.4.90.51.00 1500 275.000,00 WAGNER DOS SANTOS CARNEIRO - WAGUINHO PREFEITO MUNICIPAL PORTARIA Nº58/GP/ DE 03 DE ABRIL DE 2023 A Prefeito do Município no uso das atribuições que lhe confere o art. 19, da Lei Com-plementar 268, de 18/02/2023, com o escopo em atender ao disposto no artigo 79 do mesmo dispositivo legal supra mencionado, e considerando a decisão dos autos do Processo TCE-RJ 237.250-7/2018.\nR E S O LV E:\nArt. 1º INSTITUIR a Comissão Especial para Adequação e Avaliação de Assun-tos Ligados do Regimento Interno da Prefeitura do Município de Belford Roxo, que deverá ser realizada por membros da Controladoria Geral do Município, no pra-zo improrrogável de 30 (trinta) dias.\nArt. 2° Esta portaria entra em vigor na data de sua publicação.\nBelford Roxo, em 03 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.639, de 31 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00290",
+   "short": "LC 290/2023",
+   "title": "Lei Complementar nº 290, de 10 de março de 2023",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/302",
+   "first_law": "lc-2023-00290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-16",
+     "source_url": "https://sapl.belfordroxo.rj.leg.br/media/sapl/public/normajuridica/2023/302/lc_290_2023_10-03-23.pdf",
+     "sha256": "70b2cca35beeb537b4360767f2274b4344e761501ccdce0c3006d2ac1f7d994d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N.º 290 DE 10 DE MARÇO DE 2023 \"ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 280, DE 30 DE MARÇO DE 2022, QUE TRATA DA REVISÃO DO PLANO DIRETOR DO MUNICÍPIO DE BELFORD ROXO, E DÁ OUTRAS PROVIDÊNCIAS.\"\nAutor: Prefeito Municipal A CÂMARA MUNICIPAL DE BELFORD ROXO, Estado do Rio de Janeiro, aprovou e eu, Wagner dos Santos Carneiro, Prefeito Municipal, usando das atribuições que me são conferidas por Lei, sanciono e promulgo a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1",
+       "kind": "article",
+       "text": "Art. 1.º - A Seção IV, da Lei Complementar nº 280, de 30 de março de 2022, que contém os artigos 40, 41, 42 e 43, passa a ter a seguinte redação.\n\"Seção IV Da Cultura e do Turismo\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Para o desenvolvimento cultural da população de Belford Roxo e turístico do Município, bem como para a valorização de seu patrimônio histórico, cultural e artístico deverá ser estabelecida uma política com as seguintes diretrizes:\nI - universalização e ampliação do acesso à cultura;\nII - preservação e proteção do patrimônio histórico, cultural e artístico de Belford Roxo, viabilizando o acesso da população e utilizando os recursos de comunicação necessários para que sejam conhecidos;\nIII valorização da cultura e espaços com interesses turísticos do Município;\nIV - ampliação dos canais de participação da sociedade nas políticas de desenvol-vimento do turismo municipal e preservação do patrimônio histórico, artístico e cultural;\nV- incentivo às parcerias com a iniciativa privada;\nVI - conscientização da população sobre a importância em relação ao patrimônio histórico, artístico e cultural e informação em relação às áreas turísticas;\nVII - apoio às iniciativas comunitárias que reúnam as atividades culturais e de lazer;\nVIII - incentivo aos espetáculos culturais, musicais, teatrais, de dança e outras ex-pressões artísticas;\nIX - garantir o acesso à cultura e aos espaços turísticos às pessoas portadoras de necessidades especiais e às pessoas idosas;\nX - promover atividades que despertem o interesse das crianças e dos jovens para a cultura e o turismo locais;\nXI - ampliação e captação de novos recursos para aplicação no desenvolvimento cultural e turístico.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. A proteção, preservação e valorização do patrimônio histórico, cultural e ar-tístico do Município de Belford Roxo, bem como dos espaços turísticos municipais, serão obtidas mediante a adoção das seguintes medidas:\nI - fortalecimento da Casa de Cultura de Belford Roxo e do Conselho Municipal de Turismo;\nII - delimitação, com base em estudos prévios, das áreas históricas e turísticas da cidade a fim de caracterizá-las e protegê-las por lei;\nIII - elaboração, implantação e implementação de um plano específico para inclusão do patrimônio histórico, artístico e cultural do Município na rota turística nacional;\nIV - utilização dos instrumentos da política urbana, previstos nesta Lei, visando preservar o patrimônio histórico, artístico e cultural;\nV - promoção e divulgação dos bens, móveis e imóveis, tangíveis e intangíveis, já tombados, nos veículos de comunicação do Município;\nVI - implantação de um banco de dados sobre o acervo histórico, cultural e artísti-co do município e sua disponibilização à consulta da população.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. O estímulo às atividades culturais e turísticas no Município será obtido com a adoção das seguintes medidas:\nI - apoio e incentivo aos projetos de cinema, teatro, artes plásticas e outras expres-sões artísticas de âmbito estadual e nacional;\nII - apoio às iniciativas e projetos que valorizem e difundam a cultura local;\nIII - promoção de parcerias com o setor privado para ampliação de projetos cultu-rais e turísticos;\nIV - apoio a projetos voltados às pessoas com necessidades especiais, pessoas idosas, jovens e crianças;\nV - ampliação da Biblioteca Municipal;\nVI - apoio e promoção do lançamento de livros de escritores locais, bem como de monografias e teses de mestrado e doutorado sobre o Município;\nVII - realização de oficinas para o desenvolvimento de artes plásticas, cênicas, cir-cense e outras expressões artísticas;\nVIII - promoção e apoio às exposições coletivas e individuais de artistas locais e convidados;\nIX - participação e promoção de atividades comemorativas vinculadas ao Municí-pio;\nX - promoção de exposições fotográficas de interesse histórico, artístico e cultural;\nXI - apoio à programas estaduais e federais de incentivo à cultura e desenvolvimen-to do turismo;\nXII - incentivo à pesquisa histórica sobre o Município;\nXIII - fomento à implantação de lonas culturais e outros aparelhos, tais como, cine-mas, teatros, ginásios esportivos e espaços para realização de eventos;\nXIV - utilização de vales, colinas, montanhas, matas e outros recursos naturais para o desenvolvimento do turismo e do lazer, desde que preservadas suas caracterís-ticas originais e comprovada a compatibilidade com as diretrizes da política de conservação, recuperação e controle ambiental.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. A melhoria e ampliação do atendimento à população da rede de serviços e equipamentos voltados para a cultura e o turismo se darão mediante:\nI - instalação de equipamentos e ampliação do acervo das bibliotecas comunitá-rias;\nll - criação de espaços culturais para apresentação de manifestações da cultura popular e para a realização de oficinas;\nIII - parcerias com a iniciativa privada para a instalação de aparelhos que sirvam de atrativos para a população local e de municípios vizinhos;\nIV - elaboração de legislação municipal contendo o Plano Estratégico para Desen-volvimento do Turismo.\nArt. 2.º - A elaboração do Plano Estratégico para Desenvolvimento do Turismo no Municí-pio de Belford Roxo, bem como o cumprimento das etapas até a sua aprovação, ficarão sob responsabilidade da Secretaria Municipal de Turismo, com a colaboração do Conse-lho Municipal de Turismo.\nArt. 3.º - As eventuais despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\nArt. 4.º - Esta Lei Complementar entra em vigor na data de sua publicação.\nBelford Roxo, 10 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 290, de 10 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00282",
+   "short": "LC 282/2022",
+   "title": "Lei Complementar nº 282, de 25 de maio de 2022",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/213",
+   "first_law": "lc-2022-00282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-26",
+     "source_url": "https://sapl.belfordroxo.rj.leg.br/media/sapl/public/normajuridica/2022/213/lc_282_25-05-2022_-_divida_previdenciaria.pdf",
+     "sha256": "8c4fbf9a12244d16ad722a6005f6ac6b860fda6d7271ac084ca8cc24c8c4e271",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Complementar nº 282, de 25 de maio de 2022 \"Dispõe sobre a autorização ao Poder Executivo a aderir a parcelamentos para adequar sua dívida previdenciária\" Autor: Prefeito Municipal A CÂMARA MUNICIPAL DE BELFORD ROXO, Estado do Rio de Janeiro, aprovou e eu, Wagner dos Santos Carneiro, Prefeito Municipal, usando das atribuições que me são conferidas por Lei, sanciono e promulgo a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica concedida autorização ao Poder Executivo, para aderir a parcelamentos com observância do disposto na Emenda Constitucional no 113, de 8 de Dezembro de 2021, nos termos fixados na norma autorizativa, tanto para as contribuições do Regime Próprio de Previdência Social-RPPS quanto para as contribuições do Regime Geral de Previdência Social-RGPS.\nI - O parcelamento que trata o caput inclui os débitos das contribuições previdenciárias e dos demais débitos dos Municípios, incluídas suas autarquias e fundações, com os respectivos regimes próprios de previdência social, com vencimento até 31 de Outubro de 2021, inclusive os parcelados anteriormente, no prazo máximo de 240 (duzentos e quarenta) prestações mensais.\nII - O parcelamento que trata o caput inclui os débitos das contribuições previdenciárias dos Municípios, incluídas suas autarquias e fundações, com o Regime Geral de Previdência Social, com vencimento até 31 de outubro de 2021, ainda que em fase de execução fiscal ajuizada, inclusive os decorrentes do descumprimento de obrigações acessórias e os parcelados anteriormente, no prazo máximo de 240 (duzentos e quarenta) prestações mensais.\n§ 1°. Fica autorizada a vinculação do Fundo de Participação dos Municípios para fins de pagamento das prestações acordadas nos termos de parcelamento, observada a ordem de preferência prevista no art. 117 do Ato das Disposições Constitucionais Transitórias à Constituição da República.\n§ 2°. Fica vedada a inclusão de débitos dos Municípios aqueles considerados prescritos ou atingidos pela decadência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nEsta Lei Complementar entra em vigor na data da sua publicação, revogando as disposições em contrário.\nBelford Roxo, 25 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 282, de 25 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-01621",
+   "short": "Lei 1621/2021",
+   "title": "Lei nº 1.621, de 10 de agosto de 2021",
+   "url": "https://sapl.belfordroxo.rj.leg.br/norma/214",
+   "first_law": "lei-2021-01621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-11",
+     "source_url": "https://sapl.belfordroxo.rj.leg.br/media/sapl/public/normajuridica/2021/214/lei_ordinaria_no_1621.pdf",
+     "sha256": "bee3090bb71c5f7ddd293d0193877546a75dd81a90a4d4a3f74b0a8393fd7416",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 1.621, de 10 de agosto de 2021 \"Dispõe sobre a criação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/ FUNDEB.\"\nAUTOR : Prefeito Municipal A CÂMARA MUNICIPAL DE BELFORD ROXO, Estado do Rio de Janeiro, aprovou e eu, Marcelo Correia da Silva, Prefeito em Exercício, usando das atribuições que me são conferidas por Lei, sanciono e promulgo a seguinte L E I\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica criado o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/FUNDEB, no âmbito do Município de Belford Roxo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I Da composição\nArt. 2º.\nO Conselho a que se refere o art. 1° é constituído por 13 (treze) membros titulares, acompanhados de seus respectivos suplentes, conforme representação e indicação a seguir discriminadas:\na) 2 (dois) representantes do Poder Executivo municipal, dos quais pelo menos 1 (um) da Secretaria Municipal de Educação;\nb) 1 (um) representante dos professores da educação básica pública;\nc) 1 (um) representante dos diretores das escolas básicas públicas;\nd) 1 (um) representante dos servidores técnico-administrativos das escolas básicas públicas;\ne) 2 (dois) representantes dos pais de alunos da educação básica pública;\nf) 2 (dois) representantes dos estudantes da educação básica pública, dos quais 1 (um) indicado pela entidade de estudantes secundaristas.\ng) 1 (um) representante do respectivo Conselho Municipal de Educação (CME);\nh) 1 (um) representante do Conselho Tutelar a que se refere a Lei no 8.069, de 13 de Julho de 1990, indicado por seus pares;\ni) 2 (dois) representantes de organizações da sociedade civil;\n§ 1°.Os membros titulares que serão indicados pelo conjunto dos estabelecimentos, farão o processo eletivo organizado para escolha do Presidente.\n§ 2°. A indicação referida no caput deste artigo, para os mandatos posteriores ao primeiro, deverá ocorrer em até vinte dias antes do término do mandato vigente, para a nomeação dos conselheiros que atuarão no mandato seguinte.\n§ 3° Os conselheiros de que trata o caput deste artigo deverão guardar vínculo formal com os segmentos que representam, devendo esta condição constituir-se como pré-requisito à participação no processo eletivo previsto no\n§ 1°.\n§ 4°. São impedidos de integrar o Conselho do Fundeb:\nI - cônjuge e parentes consanguíneos ou afins, até terceiro grau, do Prefeito e do Vice-Prefeito, e dos Secretários Municipais;\nII - tesoureiro, contador ou funcionário de empresa de assessoria ou consultoria que prestem serviços relacionados à administração ou controle interno dos recursos do Fundo, bem como cônjuges, parentes consanguíneos ou afins, até terceiro grau, desses profissionais;\nIII - estudantes que não sejam emancipados; e\nIV - pais de alunos que:\na) exerçam cargos ou funções públicas de livre nomeação e exoneração no âmbito do Poder Executivo Municipal; ou\nb) prestem serviços terceirizados ao Poder Executivo Municipal.\n§ 5°. Na hipótese de inexistência de estudantes emancipados, representação estudantil poderá acompanhar as reuniões do conselho com direito a voz.\n§ 6°. O presidente do conselho será eleito por seus pares em reunião do colegiado, sendo impedido de ocupar a função o representante do governo gestor dos recursos do Fundo no âmbito do Município.\n§ 7°. As organizações da sociedade civil a que se refere este artigo:\na) são pessoas jurídicas de direito privado sem fins lucrativos, nos termos da Lei no 13.019, de 31 de Julho de 2014;\nb) desenvolvem atividades direcionadas à localidade do respectivo conselho;\nc) devem atestar o seu funcionamento há pelo menos 1 (um) ano contado da data de publicação do edital;\nd) desenvolvem atividades relacionadas à educação ou ao controle social dos gastos públicos;\ne) não figuram como beneficiárias de recursos fiscalizados pelo conselho ou como contratadas da Administração da localidade a título oneroso.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nO suplente substituirá o titular do Conselho do Fundeb nos casos de afastamentos temporários ou eventuais deste, e assumirá sua vaga temporariamente (até que seja nomeado outro titular) nas hipóteses de afastamento definitivo decorrente de:\nI - desligamento por motivos particulares;\nII - rompimento do vínculo de que trata o § 3°, do art. 2°; e\nIII - situação de impedimento previsto no § 4°, do art. 2° incorrida pelo titular no decorrer de seu mandato.\n§ 1° Na hipótese em que o conselheiro titular e/ou suplente incorrerem na situação de afastamento definitivo descrito no art. 3°, a instituição ou segmento responsável pela indicação deverá indicar novos representantes para o Conselho do Fundeb.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nO mandato dos membros do Conselho será de 4 (quatro) anos, vedada a recondução para o próximo mandato.\n§ 1° - O primeiro mandato dos membros do Conselho terá validade até a data de 31/12/2022, sendo um mandato para regularização da nova lei.\n§ 2° - A partir do dia 01/01/2023, o mandato será de 4 (quatro) anos, sendo vedada a reeleição.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II Das Competências do Conselho do FUNDEB\nArt. 5º.\nCompete ao Conselho do FUNDEB:\nI - acompanhar e controlar a repartição, transferência e aplicação dos recursos do Fundo;\nII - supervisionar a realização do Censo Escolar e a elaboração da proposta orçamentária anual do Poder Executivo Municipal, com o objetivo de concorrer para o regular e tempestivo tratamento e encaminhamento dos dados estatísticos e financeiros que alicerçam a operacionalização do Fundeb;\nIII - examinar os registros contábeis e demonstrativos gerenciais mensais e atualizados relativos aos recursos repassados ou retidos à conta do Fundo;\nIV - emitir parecer sobre as prestações de contas dos recursos do Fundo, que deverão ser disponibilizadas mensalmente pelo Poder Executivo Municipal; e\nV - ao conselho incumbe, também, acompanhar a aplicação dos recursos federais transferidos à conta do Programa Nacional de Apoio ao Transporte do Escolar - PNATE e do Programa de Apoio aos Sistemas de Ensino para Atendimento à Educação de Jovens e Adultos - PEJA e, ainda, receber e analisar as prestações de contas referentes a esses Programas, formulando pareceres conclusivos acerca da aplicação desses recursos e encaminhando-os ao Fundo Nacional de Desenvolvimento da Educação - FNDE.\nVI - outras atribuições que a legislação específica eventualmente estabeleça;\nParágrafo único . O parecer de que trata o inciso IV deste artigo deverá ser apresentado ao Poder Executivo Municipal em até trinta dias antes do vencimento do prazo para a apresentação da prestação de contas junto ao Tribunal de Contas do Estado/Municípios.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III Das Disposições Finais\nArt. 6º.\nO Conselho do Fundeb terá um Presidente e um Vice-Presidente, ambos eleitos por seus pares.\nParágrafo único . Estão impedidos de ocupar a Presidência e a Vice-presidência os conselheiros designados nos termos do art. 2°, alínea a, desta lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nNa hipótese em que o membro que ocupa a função de Presidente do Conselho do Fundeb incorrer na situação de afastamento definitivo previsto no art. 3°, a Presidência será ocupada pelo Vice-Presidente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º.\nNo prazo máximo de 30 (trinta) dias após a instalação do Conselho do Fundeb, deverá ser aprovado o Regimento Interno que viabilize seu funcionamento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º.\nAs reuniões ordinárias do Conselho do Fundeb serão realizadas trimestralmente, com a presença da maioria de seus membros, e, extraordinariamente, quando convocados pelo Presidente ou mediante solicitação por escrito de pelo menos um terço dos membros efetivos.\nParágrafo único . As deliberações serão tomadas pela maioria dos membros presentes, cabendo ao Presidente o voto de qualidade, nos casos em que o julgamento depender de desempate.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10.\nO Conselho do Fundeb atuará com autonomia em suas decisões, sem vinculação ou subordinação institucional ao Poder Executivo Municipal.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11.\nA atuação dos membros do Conselho do Fundeb:\nI - não será remunerada;\nII - é considerada atividade de relevante interesse social;\nIII - assegura isenção da obrigatoriedade de testemunhar sobre informações recebidas ou prestadas em razão do exercício de suas atividades de conselheiro, e sobre as pessoas que lhes confiarem ou deles receberem informações; e\nIV - veda, quando os conselheiros forem representantes de professores e diretores ou de servidores das escolas públicas, no curso do mandato:\na) exoneração de ofício ou demissão do cargo ou emprego sem justa causa, ou transferência involuntária do estabelecimento de ensino em que atuam;\nb) atribuição de falta injustificada ao serviço, em função das atividades do conselho; e\nc) afastamento involuntário e injustificado da condição de conselheiro antes do término do mandato para o qual tenha sido designado.\nV - veda, quando os conselheiros forem representantes de estudantes em atividades do Conselho, no curso do mandato, atribuição de falta injustificada nas atividades escolares.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12.\nO Conselho do Fundeb não contará com estrutura administrativa própria, devendo o Município garantir infraestrutura e condições materiais adequadas à execução plena das competências do Conselho e oferecer ao Ministério da Educação os dados cadastrais relativos a sua criação e composição.\nParágrafo único . A Prefeitura Municipal deverá ceder ao Conselho do Fundeb um servidor do quadro efetivo municipal para atuar como Secretário Executivo do Conselho.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13.\nO Conselho do Fundeb poderá, sempre que julgar conveniente:\nI - apresentar, ao Poder Legislativo local e aos órgãos de controle interno e externo manifestação formal acerca dos registros contábeis e dos demonstrativos gerenciais do Fundo, dando ampla transparência ao documento em sítio da Internet;\nII - por decisão da maioria de seus membros, convocar o Secretário Municipal de Educação, ou servidor equivalente, para prestar esclarecimentos acerca do fluxo de recursos e a execução das despesas do Fundo, devendo a autoridade convocada apresentar-se em prazo não superior a trinta dias.\nIII - requisitar ao Poder Executivo cópia de documentos, os quais serão imediatamente concedidos, devendo a resposta ocorrer em prazo não superior a 20 (vinte) dias, referentes a:\na) licitação, empenho, liquidação e pagamento de obras e serviços custeados com recursos do Fundo;\nb) folhas de pagamento dos profissionais da educação, as quais deverão discriminar aqueles em efetivo exercício na educação básica e indicar o respectivo nível, modalidade ou tipo de estabelecimento a que estejam vinculados;\nc) documentos referentes a convênios do Poder Executivo com as instituições comunitárias, confessionais ou filantrópicas sem fins lucrativos que são contempladas com recursos do Fundeb;\nd) outros documentos necessários ao desempenho de suas funções;\nIV - realizar visitas e inspetorias in loco para verificar:\na) o desenvolvimento regular de obras e serviços efetuados nas instituições escolares com recursos do Fundo;\nb) a adequação do serviço de transporte escolar;\nc) a utilização em benefício do sistema de ensino de bens adquiridos com recursos do Fundo.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14.\nO Município disponibilizará em sítio na Internet informações atualizadas sobre a composição e o funcionamento do respectivo conselho de que trata esta Lei, incluídos:\nI - nomes dos conselheiros e das entidades ou segmentos que representam;\nII - correio eletrônico ou outro canal de contato direto com o conselho;\nIII - atas de reuniões;\nIV - relatórios e pareceres;\nV - outros documentos produzidos pelo conselho.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15.\nDurante o prazo previsto no § 3° do art. 2°, os representantes dos segmentos indicados para o mandato subsequente do Conselho deverão se reunir com os membros do Conselho do Fundeb, cujo mandato está se encerrando, para transferência de documentos e informações de interesse do Conselho.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16.\nEsta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a lei 1.119 de 27 de Fevereiro de 2007.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.621, de 10 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
